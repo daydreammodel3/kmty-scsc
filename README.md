@@ -11,7 +11,7 @@ Keyboard and Mouse Training Yard as Small, Cute, Stylized Characters.
 - サーバー・データベース・ログインは使いません。練習の記録は外部へ送りません（CSP で `connect-src 'none'`）。
 - キャラクター（もち・ねこ・ひよこ・ふくろう先生）は、このサイトのために描いたオリジナルの SVG です（`public/js/characters.js`）。
 - **おとな（中学生以上）／こども（小学生まで）** をヘッダーで切り替えられます。こどもモードでは漢字の練習を出さず、文章の問題や説明もひらがなで表示します。選んだモードはブラウザーに保存されます（保存できない環境でも、そのページを開いている間は有効です）。
-- デザインは SCSC シリーズ（[アルゴリズムずかん](https://visa.yythzy.com/)・[ハンドシェイクずかん](https://visp.yythzy.com/)）と共通です。色・角丸・影などは `public/css/global.css` の先頭にまとめてあり、visa-scsc・visp-scsc の `src/styles.css` と同じ値です。ページ下に、3 サイトの相互リンクがあります。
+- デザインは SCSC シリーズ（[コマンドずかん](https://visc.yythzy.com/)・[アルゴリズムずかん](https://visa.yythzy.com/)・[ハンドシェイクずかん](https://visp.yythzy.com/)）と共通です。色・角丸・影などは `public/css/global.css` の先頭にまとめてあり、visc-scsc・visa-scsc・visp-scsc の `src/styles.css` と同じ値です。ページ下に、4 サイトの相互リンクがあります。
 - フォント: 本文は M PLUS Rounded 1c（シリーズ共通）、入力する文字とキーの刻印は BIZ UDPゴシック（ユニバーサルデザインフォント）。どちらも SIL Open Font License 1.1（`public/fonts/OFL-*.txt`）。外部のフォント配信は使わず、自前で配信します。
 
 ## 構成
