@@ -5,7 +5,8 @@
 //   ui.js / audience.js / keyboard-guide.js / menu.js         … 画面の共通部品
 //   exercises/*.js                                            … 練習ごとの処理
 //
-// 練習の記録は、どこにも送らない（CSP でも connect-src 'none'）。
+// 練習の記録は、どこにも送らない。外に送るのは、ページが開かれたことだけ（analytics.js）。
+import { updateAnalytics } from "./analytics.js";
 import { applyAudienceTexts, getAudience, setAudience } from "./audience.js";
 import { followShiftKey, renderKeyboard } from "./keyboard-guide.js";
 import { initMenu } from "./menu.js";
@@ -45,6 +46,7 @@ function applyAudience(next) {
   } else {
     keyboard.refreshPromptText();
   }
+  updateAnalytics(audience);
   // キャラクター（characters.js）などに知らせる
   document.dispatchEvent(new CustomEvent("audiencechange", { detail: { audience } }));
 }

@@ -8,7 +8,8 @@ Keyboard and Mouse Training Yard as Small, Cute, Stylized Characters.
 
 小さくてかわいいキャラクターと一緒に、マウス（クリック・ダブルクリック・ドラッグ&ドロップ）とキーボード入力を練習できる静的サイトです。
 
-- サーバー・データベース・ログインは使いません。練習の記録は外部へ送りません（CSP で `connect-src 'none'`）。
+- サーバー・データベース・ログインは使いません。練習の記録や入力した文字は外部へ送りません。
+- アクセス数を知るため、Google アナリティクス（GA4）を使います。送るのは「ページが開かれたこと」だけで、こどもモードでは読みこみません。測定 ID は `public/js/training/analytics.js` の `GA_ID` で、空にすると使いません。通信できる相手は `firebase.json` の CSP で決めています。
 - キャラクター（もち・ねこ・ひよこ・ふくろう先生）は、このサイトのために描いたオリジナルの SVG です（`public/js/characters.js`）。
 - **おとな（中学生以上）／こども（小学生まで）** をヘッダーで切り替えられます。こどもモードでは漢字の練習を出さず、文章の問題や説明もひらがなで表示します。選んだモードはブラウザーに保存されます（保存できない環境でも、そのページを開いている間は有効です）。
 - デザインは SCSC シリーズ（[コマンドずかん](https://visc.yythzy.com/)・[vimずかん](https://viwty.yythzy.com/)・[LinuCコマンドノート](https://visl.yythzy.com/)・[アルゴリズムずかん](https://visa.yythzy.com/)・[ハンドシェイクずかん](https://visp.yythzy.com/)）と共通です。色・角丸・影などは `public/css/global.css` の先頭にまとめてあり、visc-scsc・viwty-scsc・visa-scsc・visp-scsc の `src/styles.css` と同じ値です。ページ下に、シリーズの相互リンクがあります。
