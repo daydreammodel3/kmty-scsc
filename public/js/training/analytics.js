@@ -4,7 +4,7 @@
 // こどもモードでは読みこまない。読みこんだあとで切り替えたときも、送るのを止める。
 //
 // 測定 ID（G- で始まる）。空のあいだは何も読みこまず、ページ下の案内も出さない。
-export const GA_ID = "";
+export const GA_ID = "G-25K13FK3CR";
 
 // 開発中や web.app のアドレスで開いた分は数えない
 const HOST = "kmty.yythzy.com";
